@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rasika Priyaa - Portfolio</title>
+    <style>
+        body {
+            background-color: #f4f4f9;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        section h2 {
+            margin-top: 0;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Rasika Priyaa</h1>
+        <p>Full Stack Web Developer</p>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p>
+            I am a passionate web developer who loves to build user-friendly and dynamic websites. I specialize in both front-end and back-end technologies.
+        </p>
+    </section>
+
+    <section>
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML - Expert</li>
+            <li>CSS - Advanced</li>
+            <li>JavaScript - Intermediate</li>
+            <li>React - Advanced</li>
+            <li>Node.js - Intermediate</li>
+            <li>MongoDB - Intermediate</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Experience</h2>
+        <ul>
+            <li><strong>Web Developer</strong> - XYZ Corp (2023 - Present)</li>
+            <li><strong>Front-End Developer</strong> - ABC Inc. (2021 - 2023)</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Projects</h2>
+        <ul>
+            <li><strong>Portfolio Website:</strong> A personal portfolio built with HTML, CSS, and JavaScript.</li>
+            <li><strong>E-commerce Store:</strong> A full-featured e-commerce website built with React and Node.js.</li>
+            <li><strong>Weather App:</strong> A weather app that displays data from an API using React.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Contact</h2>
+        <p>Email: rasikapriyaa@example.com</p>
+        <p>LinkedIn: linkedin.com/in/rasikapriyaa</p>
+        <p>GitHub: github.com/rasikapriyaa</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Rasika Priyaa | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
